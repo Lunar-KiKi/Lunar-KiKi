@@ -10,7 +10,7 @@ Always up for a new challenge and creative journey.
 
 - 📫 How to reach me **lxnx.kiki@gmail.com**
 
-- ⚡ Fun fact **My MBTI is ENFJ**
+- ⚡ Fun fact **My MBTI is INFJ**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
