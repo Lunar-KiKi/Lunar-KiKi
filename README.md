@@ -1,10 +1,11 @@
-<h1 align="center">Hi, I'm Hn</h1>
+<h1 align="center">Hi, I'm KiKi</h1>
 <h3 align="center">AI Engineer</h3>
+<p align="center">문종건 (KiKi)</p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lxnx-hn&label=Profile%20views&color=0e75b6&style=flat" alt="lxnx-hn" /> </p>
 
 - 💬 AI Engineer · RAG / Search / Ranking / RL  
-Always up for a new challenge and creative journey.  
+데이터 준비부터 모델 평가, 백엔드와 배포까지 직접 확인하며 프로젝트를 진행합니다.  
 
 - 🔗 Portfolio **https://lxnx-hn.github.io/**
 
@@ -12,10 +13,18 @@ Always up for a new challenge and creative journey.
 
 - ⚡ Fun fact **My MBTI is INFJ**
 
+<h3 align="left">대표 프로젝트</h3>
+
+- **[동넷](https://github.com/LxNx-Hn/KT-10)** · 부산 교통약자 맞춤형 경로 추천 PWA, KT 디지털인재 장학생 10조 AI팀장 (랭킹 모델·평가 데이터·백엔드 연결 담당)
+- **[창업 RAG 챗봇](https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter)** · 동성로 창업지원 RAG 챗봇, KT 디지털인재 X 블루보드 9조 Project Leader
+- **[졸업 연구 Cube-RAG](https://github.com/LxNx-Hn/M_RAG)** · 한국어 질문·영어 논문 RAG에서 HyDE·CAD·SCD 비교, 답변 480개 평가로 답변 관련성 0.683 → 0.763 (HyDE)
+- **[PPO 강화학습](https://github.com/LxNx-Hn/AI_FinalTerm)** · Unity ML-Agents 보스전 PPO 학습, 100만 스텝 후 최근 100판 클리어율 80%
+- **[시계열 예측](https://github.com/LxNx-Hn/kb-apartment-price-forecast)** · KB 아파트 매매가격지수 3주 예측, ARIMA H+3 RMSE 0.409로 나이브 기준(0.876) 대비 약 53% 감소
+- **[멀티모달 분류](https://github.com/LxNx-Hn/tmdb-multimodal-genre-classification)** · TMDb 포스터·줄거리 10개 장르 분류, ResNet50+Transformer late fusion 정확도 0.729
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://instagram.com/lxnx_hxnxxl" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="lxnx_hxnxxl" height="30" width="40" /></a>
-<a href="https://discord.gg/kiki_hxnxxl" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="kiki_hxnxxl" height="30" width="40" /></a>
 </p>
 <h3 align="left">Languages and Tools:</h3>
 <!-- Languages -->
@@ -25,7 +34,6 @@ Always up for a new challenge and creative journey.
   <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white"/></a>
   <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/></a>
   <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank"><img src="https://img.shields.io/badge/-C%23-512BD4?style=flat&logo=dotnet&logoColor=white"/></a>
-  <a href="https://developer.apple.com/swift/" target="_blank"><img src="https://img.shields.io/badge/-Swift-FA7343?style=flat&logo=swift&logoColor=white"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css&logoColor=white"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/></a>
@@ -52,7 +60,6 @@ Always up for a new challenge and creative journey.
 <h4>Development & Collaboration Tools</h4>
 <p>
   <a href="https://code.visualstudio.com/" target="_blank"><img src="https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visualstudiocode&logoColor=white"/></a>
-  <a href="https://developer.apple.com/xcode/" target="_blank"><img src="https://img.shields.io/badge/-Xcode-147EFB?style=flat&logo=xcode&logoColor=white"/></a>
   <a href="https://discord.com/" target="_blank"><img src="https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=white"/></a>
   <a href="https://www.notion.so/" target="_blank"><img src="https://img.shields.io/badge/-Notion-000000?style=flat&logo=notion&logoColor=white"/></a>
   <a href="https://jupyter.org/" target="_blank"><img src="https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/></a>
@@ -74,7 +81,6 @@ Always up for a new challenge and creative journey.
   <a href="https://cloud.google.com/" target="_blank"><img src="https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=google-cloud&logoColor=white"/></a>
   <a href="https://aws.amazon.com/" target="_blank"><img src="https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white"/></a>
   <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white"/></a>
-  <a href="https://kubernetes.io/" target="_blank"><img src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/></a>
   <a href="https://docs.microsoft.com/en-us/windows/wsl/" target="_blank"><img src="https://img.shields.io/badge/-WSL2-4D4D4D?style=flat&logo=linux&logoColor=white"/></a>
   <a href="https://www.netlify.com/" target="_blank"><img src="https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white"/></a>
   <a href="https://www.runpod.io/" target="_blank"><img src="https://img.shields.io/badge/Runpod-6366F1?style=flat&logo=pytorch&logoColor=white"/></a>
