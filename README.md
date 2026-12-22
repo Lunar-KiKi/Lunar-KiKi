@@ -2,12 +2,12 @@
 <h3 align="center">AI Engineer</h3>
 <p align="center">문종건 (KiKi)</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lxnx-hn&label=Profile%20views&color=0e75b6&style=flat" alt="lxnx-hn" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=lunar-kiki&label=Profile%20views&color=0e75b6&style=flat" alt="lunar-kiki" /> </p>
 
 - 💬 AI Engineer · RAG / Search / Ranking / RL  
 데이터 준비부터 모델 평가, 백엔드와 배포까지 직접 확인하며 프로젝트를 진행합니다.  
 
-- 🔗 Portfolio **https://lxnx-hn.github.io/**
+- 🔗 Portfolio **https://lunar-kiki.github.io/**
 
 - 📫 How to reach me **lxnx.kiki@gmail.com**
 
@@ -15,12 +15,12 @@
 
 <h3 align="left">대표 프로젝트</h3>
 
-- **[동넷](https://github.com/LxNx-Hn/KT-10)** · 부산 교통약자 맞춤형 경로 추천 PWA, KT 디지털인재 장학생 10조 AI팀장 (랭킹 모델·평가 데이터·백엔드 연결 담당)
-- **[창업 RAG 챗봇](https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter)** · 동성로 창업지원 RAG 챗봇, KT 디지털인재 X 블루보드 9조 Project Leader
-- **[졸업 연구 Cube-RAG](https://github.com/LxNx-Hn/M_RAG)** · 한국어 질문·영어 논문 RAG에서 HyDE·CAD·SCD 비교, 답변 480개 평가로 답변 관련성 0.683 → 0.763 (HyDE)
-- **[PPO 강화학습](https://github.com/LxNx-Hn/AI_FinalTerm)** · Unity ML-Agents 보스전 PPO 학습, 100만 스텝 후 최근 100판 클리어율 80%
-- **[시계열 예측](https://github.com/LxNx-Hn/kb-apartment-price-forecast)** · KB 아파트 매매가격지수 3주 예측, ARIMA H+3 RMSE 0.409로 나이브 기준(0.876) 대비 약 53% 감소
-- **[멀티모달 분류](https://github.com/LxNx-Hn/tmdb-multimodal-genre-classification)** · TMDb 포스터·줄거리 10개 장르 분류, ResNet50+Transformer late fusion 정확도 0.729
+- **[동넷](https://github.com/Lunar-KiKi/KT-10)** · 부산 교통약자 맞춤형 경로 추천 PWA, KT 디지털인재 장학생 10조 AI팀장 (랭킹 모델·평가 데이터·백엔드 연결 담당)
+- **[창업 RAG 챗봇](https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter)** · 동성로 창업지원 RAG 챗봇, KT 디지털인재 X 블루보드 9조 Project Leader
+- **[졸업 연구 Cube-RAG](https://github.com/Lunar-KiKi/M_RAG)** · 한국어 질문·영어 논문 RAG에서 HyDE·CAD·SCD 비교, 답변 480개 평가로 답변 관련성 0.683 → 0.763 (HyDE)
+- **[PPO 강화학습](https://github.com/Lunar-KiKi/AI_FinalTerm)** · Unity ML-Agents 보스전 PPO 학습, 100만 스텝 후 최근 100판 클리어율 80%
+- **[시계열 예측](https://github.com/Lunar-KiKi/kb-apartment-price-forecast)** · KB 아파트 매매가격지수 3주 예측, ARIMA H+3 RMSE 0.409로 나이브 기준(0.876) 대비 약 53% 감소
+- **[멀티모달 분류](https://github.com/Lunar-KiKi/tmdb-multimodal-genre-classification)** · TMDb 포스터·줄거리 10개 장르 분류, ResNet50+Transformer late fusion 정확도 0.729
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -94,14 +94,14 @@
 </p>
 
 <!-- GitHub Profile Summary Cards -->
-<p><img align="center" src="https://raw.githubusercontent.com/LxNx-Hn/LxNx-Hn/main/profile-summary-card-output/default/0-profile-details.svg" alt="profile-details" /></p>
+<p><img align="center" src="https://raw.githubusercontent.com/Lunar-KiKi/Lunar-KiKi/main/profile-summary-card-output/default/0-profile-details.svg" alt="profile-details" /></p>
 
 <p>
-  <img align="center" src="https://raw.githubusercontent.com/LxNx-Hn/LxNx-Hn/main/profile-summary-card-output/default/1-repos-per-language.svg" alt="repos-per-language" width="400" />
-  <img align="center" src="https://raw.githubusercontent.com/LxNx-Hn/LxNx-Hn/main/profile-summary-card-output/default/2-most-commit-language.svg" alt="most-commit-language" width="400" />
+  <img align="center" src="https://raw.githubusercontent.com/Lunar-KiKi/Lunar-KiKi/main/profile-summary-card-output/default/1-repos-per-language.svg" alt="repos-per-language" width="400" />
+  <img align="center" src="https://raw.githubusercontent.com/Lunar-KiKi/Lunar-KiKi/main/profile-summary-card-output/default/2-most-commit-language.svg" alt="most-commit-language" width="400" />
 </p>
 
 <p>
-  <img align="center" src="https://raw.githubusercontent.com/LxNx-Hn/LxNx-Hn/main/profile-summary-card-output/default/3-stats.svg" alt="stats" width="400" />
-  <img align="center" src="https://raw.githubusercontent.com/LxNx-Hn/LxNx-Hn/main/profile-summary-card-output/default/4-productive-time.svg" alt="productive-time" width="400" />
+  <img align="center" src="https://raw.githubusercontent.com/Lunar-KiKi/Lunar-KiKi/main/profile-summary-card-output/default/3-stats.svg" alt="stats" width="400" />
+  <img align="center" src="https://raw.githubusercontent.com/Lunar-KiKi/Lunar-KiKi/main/profile-summary-card-output/default/4-productive-time.svg" alt="productive-time" width="400" />
 </p>
