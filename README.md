@@ -4,14 +4,14 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lunar-kiki&label=Profile%20views&color=0e75b6&style=flat" alt="lunar-kiki" /> </p>
 
-- 💬 AI Engineer · RAG / Search / Ranking / RL  
+- AI Engineer · RAG / Search / Ranking / RL  
 데이터 준비부터 모델 평가, 백엔드와 배포까지 직접 확인하며 프로젝트를 진행합니다.  
 
 - 🔗 Portfolio **https://lunar-kiki.github.io/**
 
 - 📫 How to reach me **lxnx.kiki@gmail.com**
 
-- ⚡ Fun fact **My MBTI is INFJ**
+- TMI... : **My MBTI is INFJ**
 
 <h3 align="left">대표 프로젝트</h3>
 
